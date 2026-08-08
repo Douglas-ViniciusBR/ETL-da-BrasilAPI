@@ -1,0 +1,27 @@
+{
+  "info": {
+    "_postman_id": "d0ed302f-308d-4306-8fcb-2d7839945aa2",
+    "name": "ETL - BrasilAPI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "57196813",
+    "_collection_link": "https://go.postman.co/collection/57196813-d0ed302f-308d-4306-8fcb-2d7839945aa2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Paticipantes PIX",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Bancos",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
